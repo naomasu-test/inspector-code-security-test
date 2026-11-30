@@ -23,3 +23,7 @@ def unsafe_deserialize(data):
 # Hardcoded secret
 SECRET_KEY = "sk-proj-abc123def456ghi789"
 DATABASE_URL = "postgresql://admin:password123@prod-db.example.com:5432/mydb"
+
+def unsafe_eval(user_input):
+    # Eval injection vulnerability
+    return eval(user_input)
